@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">Demo Base</string>
+    <string name="home_post_min_read">%1$s - %2$d min read</string>
+    <string name="bookmark">Bookmark</string>
+    <string name="unbookmark">Unbookmark</string>
+</resources>
